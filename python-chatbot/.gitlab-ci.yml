@@ -1,0 +1,31 @@
+image: python:3.12
+
+stages:
+  - install
+  - test
+  - deploy
+
+# Stage 1: Install dependencies
+install_dependencies:
+  stage: install
+  script:
+    - echo "Installing Python dependencies"
+    - pip install -r requirements.txt
+    - echo "Dependencies installed successfully"
+
+# Stage 2: Test application
+test_application:
+  stage: test
+  script:
+    - echo "Testing FastAPI application"
+    - python -c "import main; print('FastAPI application imported successfully')"
+    - echo "Running application tests"
+
+# Stage 3: Intentionally fail
+deploy_application:
+  stage: deploy
+  script:
+    - echo "Starting deployment"
+    - echo "Checking deployment configuration"
+    - echo "ERROR: Deployment failed intentionally"
+    - exit 1
