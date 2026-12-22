@@ -1,0 +1,3 @@
+url = "https://data.gov.in/resource/9eaaa510-83c9-4071-96d8-f8bbef1a019d"
+api_key = "579b464db66ec23bdd0000019ad04b2d68224883699c97e873633731"
+format                    json 
